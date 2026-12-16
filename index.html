@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="Alitère — independent artist, writer and philosophical thinker exploring art, ideas and continuous learning.">
+  <title>Alitère — Artist · Writer · Philosopher</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #080808;
+      --panel: #101010;
+      --text: #f3f3f0;
+      --muted: #a3a39f;
+      --line: #292929;
+      --soft: #d0d0ca;
+      --max: 1120px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+    .wrap { width: min(var(--max), calc(100% - 48px)); margin: 0 auto; }
+    header {
+      min-height: 82px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--line);
+    }
+    .brand {
+      text-decoration: none;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.65rem;
+      letter-spacing: .015em;
+    }
+    .header-note {
+      color: var(--muted);
+      font-size: .72rem;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+    .hero { padding: clamp(76px, 13vw, 150px) 0 76px; }
+    .eyebrow {
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: .19em;
+      font-size: .72rem;
+      margin: 0 0 25px;
+    }
+    h1 {
+      margin: 0;
+      max-width: 1100px;
+      font-size: clamp(2.4rem, 7.4vw, 6.4rem);
+      line-height: .99;
+      letter-spacing: -.065em;
+      font-weight: 650;
+      text-wrap: balance;
+    }
+    h1 span { color: #858580; }
+    .hero-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: end;
+      gap: 32px;
+      margin-top: 42px;
+    }
+    .intro {
+      max-width: 620px;
+      color: var(--soft);
+      font-size: clamp(1rem, 1.7vw, 1.18rem);
+      margin: 0;
+    }
+    .social-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      border: 1px solid #555;
+      border-radius: 999px;
+      padding: 12px 18px;
+      white-space: nowrap;
+      transition: background .2s ease, border-color .2s ease;
+    }
+    .social-link:hover { background: #1b1b1b; border-color: #aaa; }
+    .social-link svg { width: 18px; height: 18px; }
+    .disciplines {
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      padding: 38px 0 34px;
+    }
+    .section-label {
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: .17em;
+      font-size: .7rem;
+      margin: 0 0 30px;
+    }
+    .discipline-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 26px;
+    }
+    .discipline { padding: 8px 0 18px; }
+    .discipline svg { width: 27px; height: 27px; margin-bottom: 17px; color: #d5d5d0; }
+    .discipline h2 {
+      margin: 0 0 7px;
+      font-size: clamp(1.12rem, 2.3vw, 1.55rem);
+      letter-spacing: .035em;
+      font-weight: 620;
+    }
+    .discipline p { color: var(--muted); margin: 0; font-size: .96rem; }
+    .practice {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      padding: 28px 0;
+      border-bottom: 1px solid var(--line);
+      color: var(--soft);
+      font-size: .93rem;
+    }
+    .practice strong { color: var(--text); font-weight: 550; }
+    .about {
+      display: grid;
+      grid-template-columns: .7fr 1.3fr;
+      gap: 50px;
+      padding: 88px 0;
+    }
+    .about h2 {
+      margin: 0;
+      font-size: clamp(1.7rem, 3.4vw, 2.6rem);
+      letter-spacing: -.045em;
+      line-height: 1.1;
+      font-weight: 550;
+    }
+    .about-copy { max-width: 650px; }
+    .about-copy p { color: var(--soft); margin: 0 0 18px; }
+    .about-copy p:last-child { margin-bottom: 0; }
+    .footer {
+      border-top: 1px solid var(--line);
+      padding: 26px 0 34px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      color: var(--muted);
+      font-size: .82rem;
+    }
+    .footer a { text-decoration: none; }
+    .footer a:hover { color: var(--text); }
+    @media (max-width: 680px) {
+      .wrap { width: min(100% - 36px, var(--max)); }
+      header { min-height: 70px; }
+      .header-note { font-size: .61rem; letter-spacing: .12em; }
+      .hero { padding: 83px 0 56px; }
+      h1 { font-size: clamp(2.45rem, 11vw, 4.3rem); line-height: 1.02; }
+      .hero-bottom { align-items: flex-start; flex-direction: column; margin-top: 28px; gap: 24px; }
+      .discipline-grid { gap: 12px; }
+      .discipline h2 { font-size: clamp(.88rem, 3.5vw, 1.15rem); letter-spacing: 0; }
+      .discipline p { font-size: .82rem; line-height: 1.5; }
+      .discipline svg { width: 23px; height: 23px; }
+      .practice { align-items: flex-start; flex-direction: column; gap: 5px; font-size: .86rem; }
+      .about { grid-template-columns: 1fr; gap: 24px; padding: 65px 0; }
+      .footer { align-items: flex-start; flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="#" aria-label="Alitère home">Alitère.</a>
+      <div class="header-note">Independent creative practice</div>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="main-title">
+        <p class="eyebrow">Art · Ideas · Independent learning</p>
+        <h1 id="main-title">ARTIST. WRITER.<br><span>PHILOSOPHER.</span></h1>
+        <div class="hero-bottom">
+          <p class="intro">An independent creative practice shaped by visual art, writing and philosophical inquiry — guided by curiosity, continuous learning and the pursuit of original expression.</p>
+          <a class="social-link" href="https://www.instagram.com/crxesd_ruslanov?bqrl=MWRudTdoZmlzc3U4ZQ==" target="_blank" rel="noopener noreferrer" aria-label="Visit Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="18" cy="6" r="1" fill="currentColor" stroke="none"></circle>
+            </svg>
+            Instagram <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="disciplines" aria-labelledby="disciplines-title">
+        <p class="section-label" id="disciplines-title">Primary disciplines</p>
+        <div class="discipline-grid">
+          <article class="discipline">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3a9 9 0 1 0 0 18h1.2a2 2 0 0 0 1.5-3.3 1.8 1.8 0 0 1 1.4-3h.9A4 4 0 0 0 21 10.6C21 6.4 17 3 12 3Z"></path><path d="M7.5 10h.01M10 6.8h.01M15 7.5h.01M17.5 10.5h.01"></path>
+            </svg>
+            <h2>ARTIST</h2>
+            <p>Visual expression</p>
+          </article>
+          <article class="discipline">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 6.5C9.5 4.5 6.5 4 3 4.5v15c3.5-.5 6.5 0 9 2 2.5-2 5.5-2.5 9-2v-15c-3.5-.5-6.5 0-9 2Z"></path><path d="M12 6.5v15"></path>
+            </svg>
+            <h2>WRITER</h2>
+            <p>Ideas &amp; literature</p>
+          </article>
+          <article class="discipline">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9.5 4.5A3.5 3.5 0 0 0 6 8c0 .5.1 1 .3 1.4A3.8 3.8 0 0 0 5 16.6 3.5 3.5 0 0 0 9.5 20c1.2 0 2.1-.5 2.5-1.5V5.8c-.5-.8-1.4-1.3-2.5-1.3Z"></path><path d="M14.5 4.5A3.5 3.5 0 0 1 18 8c0 .5-.1 1-.3 1.4a3.8 3.8 0 0 1 1.3 7.2 3.5 3.5 0 0 1-4.5 3.4c-1.2 0-2.1-.5-2.5-1.5V5.8c.5-.8 1.4-1.3 2.5-1.3Z"></path><path d="M8.5 10.5c1.5 0 2.5.8 3.5 1.8M15.5 10.5c-1.5 0-2.5.8-3.5 1.8M9 16c1.2 0 2 .5 3 1.5m3-1.5c-1.2 0-2 .5-3 1.5"></path>
+            </svg>
+            <h2>PHILOSOPHER</h2>
+            <p>Inquiry &amp; thought</p>
+          </article>
+        </div>
+      </section>
+
+      <div class="practice">
+        <span><strong>Independent learning</strong> · Creative development · Intellectual exploration</span>
+        <span>Always in progress.</span>
+      </div>
+
+      <section class="about" id="about">
+        <div>
+          <p class="section-label">About Alitère</p>
+          <h2>A practice of creating, questioning and learning.</h2>
+        </div>
+        <div class="about-copy">
+          <p>Alitère is a personal platform for creative work and intellectual exploration. It brings together visual art, writing and philosophical inquiry, with room for new interests, disciplines and projects to develop.</p>
+          <p>This is an evolving body of work: a place to share original creations, document ideas and pursue knowledge through curiosity, experimentation and consistent effort.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>© <span id="year"></span> Alitère. All rights reserved.</span>
+      <a href="https://www.instagram.com/crxesd_ruslanov?bqrl=MWRudTdoZmlzc3U4ZQ==" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
+    </footer>
+  </div>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+            </html>
+            
