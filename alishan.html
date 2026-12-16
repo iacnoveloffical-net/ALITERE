@@ -1,0 +1,1060 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ALISHAN | Tradition, Reimagined</title>
+
+<meta name="description" content="Discover ALISHAN, contemporary Bangladeshi fashion for men, women, boys and girls. Explore modern Panjabi, Salwar Kameez and culturally inspired clothing.">
+
+<meta name="theme-color" content="#49305f">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --purple: #49305f;
+  --purple2: #76548d;
+  --lavender: #e9dff0;
+  --cream: #faf8f5;
+  --gold: #b89a69;
+  --dark: #29232e;
+  --muted: #827b84;
+  --white: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 85px;
+}
+
+body {
+  background: var(--cream);
+  color: var(--dark);
+  font-family: 'DM Sans', sans-serif;
+  overflow-x: hidden;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+}
+
+.announcement {
+  background: var(--purple);
+  color: white;
+  text-align: center;
+  padding: 10px;
+  font-size: 10px;
+  letter-spacing: 2.5px;
+}
+
+/* HEADER */
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  height: 82px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(250,248,245,.97);
+  border-bottom: 1px solid #eee7ef;
+  backdrop-filter: blur(12px);
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 30px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  color: var(--purple);
+}
+
+.logo-sub {
+  display: block;
+  text-align: center;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 8px;
+  letter-spacing: 3px;
+  color: var(--muted);
+  margin-top: 2px;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  gap: 27px;
+}
+
+nav a {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  transition: .3s;
+}
+
+nav a:hover {
+  color: var(--purple2);
+}
+
+.header-social {
+  display: flex;
+  gap: 17px;
+}
+
+.header-social a {
+  color: var(--purple);
+  font-size: 19px;
+  font-weight: bold;
+}
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: var(--purple);
+  font-size: 27px;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 650px;
+  display: flex;
+  align-items: center;
+  padding: 80px 9%;
+  color: white;
+  background:
+    linear-gradient(90deg,
+      rgba(35,22,43,.88),
+      rgba(35,22,43,.48),
+      rgba(35,22,43,.12)),
+    url('https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=2000&q=90')
+    center 35% / cover no-repeat;
+}
+
+.hero-content {
+  max-width: 600px;
+}
+
+.eyebrow {
+  color: #e5d3ed;
+  font-size: 11px;
+  letter-spacing: 4px;
+  font-weight: 700;
+  margin-bottom: 22px;
+}
+
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(52px, 8vw, 86px);
+  font-weight: 500;
+  line-height: 1.08;
+  margin-bottom: 24px;
+}
+
+.hero p {
+  max-width: 450px;
+  color: #eee7f0;
+  font-size: 14px;
+  line-height: 2;
+  margin-bottom: 32px;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--purple);
+  color: white;
+  padding: 16px 27px;
+  border: 1px solid var(--purple);
+  font-size: 10px;
+  letter-spacing: 2px;
+  font-weight: 700;
+  transition: .3s;
+}
+
+.btn:hover {
+  background: var(--purple2);
+  border-color: var(--purple2);
+  transform: translateY(-3px);
+}
+
+.btn-white {
+  background: white;
+  color: var(--purple);
+  border-color: white;
+}
+
+/* GENERAL SECTIONS */
+
+section {
+  padding: 90px 7%;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.section-heading span {
+  color: var(--purple2);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 4px;
+}
+
+.section-heading h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(32px, 4vw, 46px);
+  font-weight: 500;
+  margin: 13px 0;
+}
+
+.section-heading p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* COLLECTIONS */
+
+.categories {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 19px;
+}
+
+.category {
+  position: relative;
+  height: 370px;
+  overflow: hidden;
+  background: var(--lavender);
+  cursor: pointer;
+}
+
+.category img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  transition: transform .6s;
+}
+
+.category:hover img {
+  transform: scale(1.07);
+}
+
+.category-info {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 45px 15px 23px;
+  text-align: center;
+  color: white;
+  background: linear-gradient(transparent, rgba(27,15,34,.85));
+}
+
+.category-info h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 27px;
+  font-weight: 500;
+}
+
+.category-info p {
+  font-size: 9px;
+  letter-spacing: 2px;
+  margin-top: 7px;
+}
+
+/* FEATURED PRODUCTS */
+
+.featured {
+  background: #f0eaf3;
+}
+
+.filters {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 38px;
+}
+
+.filter {
+  background: transparent;
+  border: 1px solid #d6c6df;
+  color: var(--purple);
+  padding: 11px 20px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.filter.active,
+.filter:hover {
+  background: var(--purple);
+  color: white;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.product {
+  background: white;
+  transition: transform .3s;
+  overflow: hidden;
+}
+
+.product:hover {
+  transform: translateY(-5px);
+}
+
+.product[hidden] {
+  display: none;
+}
+
+.product-image {
+  height: 320px;
+  overflow: hidden;
+  background: #e4d9e9;
+}
+
+.product-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .5s;
+}
+
+.product:hover img {
+  transform: scale(1.05);
+}
+
+.product-info {
+  padding: 19px;
+}
+
+.product-info small {
+  color: var(--purple2);
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.product-info h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 19px;
+  font-weight: 500;
+  margin: 9px 0;
+}
+
+.product-info p {
+  font-size: 11px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.product-price {
+  color: var(--purple) !important;
+  font-weight: 700;
+  margin-top: 10px;
+}
+
+.sample-note {
+  text-align: center;
+  font-size: 11px;
+  color: var(--muted);
+  margin-top: 28px;
+}
+
+/* BRAND STORY */
+
+.story {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 65px;
+  align-items: center;
+}
+
+.story-image {
+  height: 490px;
+  overflow: hidden;
+  background: var(--lavender);
+}
+
+.story-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.story-text span {
+  font-size: 10px;
+  color: var(--purple2);
+  letter-spacing: 4px;
+  font-weight: 700;
+}
+
+.story-text h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 45px;
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 22px 0;
+}
+
+.story-text p {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 2;
+  margin-bottom: 18px;
+}
+
+/* PROMOTIONAL BANNER */
+
+.banner {
+  text-align: center;
+  background: var(--purple);
+  color: white;
+  padding: 75px 20px;
+}
+
+.banner h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(30px, 5vw, 43px);
+  font-weight: 500;
+  margin-bottom: 15px;
+}
+
+.banner p {
+  font-size: 13px;
+  color: #e6dce9;
+  margin-bottom: 28px;
+  line-height: 1.8;
+}
+
+/* FOOTER */
+
+footer {
+  background: #29232e;
+  color: white;
+  padding: 70px 7% 25px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 40px;
+  padding-bottom: 50px;
+}
+
+.footer-brand .logo {
+  color: white;
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+.footer-brand .logo-sub {
+  color: #c4b6cb;
+}
+
+.footer-brand p,
+.footer-column p {
+  color: #c4bbc9;
+  font-size: 12px;
+  line-height: 2;
+}
+
+.footer-column h3 {
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin-bottom: 22px;
+}
+
+.footer-column a {
+  display: block;
+  font-size: 12px;
+  color: #c4bbc9;
+  margin-bottom: 15px;
+  transition: .3s;
+}
+
+.footer-column a:hover {
+  color: white;
+}
+
+.socials {
+  display: flex;
+  gap: 17px;
+  margin-top: 22px;
+}
+
+.socials a {
+  width: 37px;
+  height: 37px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #6e6175;
+  border-radius: 50%;
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+  transition: .3s;
+}
+
+.socials a:hover {
+  background: var(--purple2);
+  border-color: var(--purple2);
+}
+
+.future-domain {
+  color: #c4b1d0;
+  font-size: 11px;
+  margin-top: 22px;
+}
+
+.footer-bottom {
+  border-top: 1px solid #514756;
+  padding-top: 23px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+  color: #aaa0af;
+  font-size: 10px;
+}
+
+/* MOBILE */
+
+@media(max-width:950px) {
+  .categories,
+  .products {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media(max-width:650px) {
+  header {
+    height: 72px;
+    padding: 0 5%;
+  }
+
+  .logo {
+    font-size: 25px;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  nav {
+    display: none;
+    position: absolute;
+    top: 72px;
+    left: 0;
+    right: 0;
+    background: var(--cream);
+    padding: 25px 7%;
+    flex-direction: column;
+    align-items: flex-start;
+    border-bottom: 1px solid #eee;
+  }
+
+  nav.open {
+    display: flex;
+  }
+
+  .header-social {
+    display: none;
+  }
+
+  .hero {
+    min-height: 560px;
+    padding: 60px 7%;
+    background-position: 57% center;
+  }
+
+  .hero h1 {
+    font-size: 55px;
+  }
+
+  section {
+    padding: 65px 5%;
+  }
+
+  .categories,
+  .products {
+    gap: 12px;
+  }
+
+  .category {
+    height: 260px;
+  }
+
+  .product-image {
+    height: 225px;
+  }
+
+  .product-info {
+    padding: 13px;
+  }
+
+  .story {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .story-image {
+    height: 350px;
+  }
+
+  .story-text h2 {
+    font-size: 36px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 35px 20px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+  }
+}
+
+@media(max-width:380px) {
+  .category {
+    height: 215px;
+  }
+
+  .product-image {
+    height: 180px;
+  }
+
+  .filter {
+    padding: 9px 13px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="announcement">
+  CONTEMPORARY BANGLADESHI FASHION · ALISHAN
+</div>
+
+<header>
+
+  <a href="#home" class="logo">
+    ALISHAN
+    <span class="logo-sub">TRADITION, REIMAGINED</span>
+  </a>
+
+  <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">
+    ☰
+  </button>
+
+  <nav id="navigation">
+    <a href="#home">HOME</a>
+    <a href="#collections">COLLECTIONS</a>
+    <a href="#featured">FEATURED</a>
+    <a href="#about">OUR STORY</a>
+    <a href="#contact">CONTACT</a>
+  </nav>
+
+  <div class="header-social">
+    <a href="https://www.facebook.com/share/1AGec1BAfG/"
+       target="_blank" rel="noopener" aria-label="Facebook">f</a>
+  </div>
+
+</header>
+
+<main>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+  <div class="hero-content">
+
+    <div class="eyebrow">
+      A NEW EXPRESSION OF HERITAGE
+    </div>
+
+    <h1>
+      Tradition,<br>
+      Reimagined.
+    </h1>
+
+    <p>
+      Discover a contemporary expression of Bangladeshi fashion.
+      Where cultural heritage meets modern style, elegance
+      and individuality.
+    </p>
+
+    <a href="#collections" class="btn btn-white">
+      EXPLORE COLLECTIONS →
+    </a>
+
+  </div>
+
+</section>
+
+<!-- COLLECTIONS -->
+
+<section id="collections">
+
+  <div class="section-heading">
+    <span>FIND YOUR STYLE</span>
+    <h2>Explore Our Collections</h2>
+    <p>
+      Contemporary styles for every generation and every occasion.
+    </p>
+  </div>
+
+  <div class="categories">
+
+    <a href="#featured" class="category" data-category="men">
+      <img
+        src="https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=750&q=85"
+        alt="Men's collection">
+      <div class="category-info">
+        <h3>Men</h3>
+        <p>TIMELESS ELEGANCE</p>
+      </div>
+    </a>
+
+    <a href="#featured" class="category" data-category="women">
+      <img
+        src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=750&q=85"
+        alt="Women's collection">
+      <div class="category-info">
+        <h3>Women</h3>
+        <p>GRACE & EXPRESSION</p>
+      </div>
+    </a>
+
+    <a href="#featured" class="category" data-category="boys">
+      <img
+        src="https://images.unsplash.com/photo-1503919005314-30d93d07d823?auto=format&fit=crop&w=750&q=85"
+        alt="Boys' collection">
+      <div class="category-info">
+        <h3>Boys</h3>
+        <p>YOUNG & CONFIDENT</p>
+      </div>
+    </a>
+
+    <a href="#featured" class="category" data-category="girls">
+      <img
+        src="https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?auto=format&fit=crop&w=750&q=85"
+        alt="Girls' collection">
+      <div class="category-info">
+        <h3>Girls</h3>
+        <p>CHILDHOOD IN STYLE</p>
+      </div>
+    </a>
+
+  </div>
+
+</section>
+
+<!-- FEATURED COLLECTION -->
+
+<section class="featured" id="featured">
+
+  <div class="section-heading">
+    <span>CURATED FOR YOU</span>
+    <h2>Featured Collection</h2>
+    <p>
+      A glimpse into the world of Alishan.
+    </p>
+  </div>
+
+  <div class="filters">
+    <button class="filter active" data-filter="all">ALL</button>
+    <button class="filter" data-filter="men">MEN</button>
+    <button class="filter" data-filter="women">WOMEN</button>
+    <button class="filter" data-filter="boys">BOYS</button>
+    <button class="filter" data-filter="girls">GIRLS</button>
+  </div>
+
+  <div class="products">
+
+    <article class="product" data-type="men">
+      <div class="product-image">
+        <img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=700&q=85" alt="Men's fashion">
+      </div>
+      <div class="product-info">
+        <small>MEN'S COLLECTION</small>
+        <h3>Classic Panjabi</h3>
+        <p>Contemporary traditional style.</p>
+        <p class="product-price">Price coming soon</p>
+      </div>
+    </article>
+
+    <article class="product" data-type="women">
+      <div class="product-image">
+        <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=700&q=85" alt="Women's fashion">
+      </div>
+      <div class="product-info">
+        <small>WOMEN'S COLLECTION</small>
+        <h3>Elegant Ensemble</h3>
+        <p>Graceful everyday fashion.</p>
+        <p class="product-price">Price coming soon</p>
+      </div>
+    </article>
+
+    <article class="product" data-type="boys">
+      <div class="product-image">
+        <img src="https://images.unsplash.com/photo-1503919005314-30d93d07d823?auto=format&fit=crop&w=700&q=85" alt="Boys' fashion">
+      </div>
+      <div class="product-info">
+        <small>BOYS' COLLECTION</small>
+        <h3>Little Gentleman</h3>
+        <p>Modern looks for young ones.</p>
+        <p class="product-price">Price coming soon</p>
+      </div>
+    </article>
+
+    <article class="product" data-type="girls">
+      <div class="product-image">
+        <img src="https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?auto=format&fit=crop&w=700&q=85" alt="Girls' fashion">
+      </div>
+      <div class="product-info">
+        <small>GIRLS' COLLECTION</small>
+        <h3>Little Elegance</h3>
+        <p>Beautiful styles for every occasion.</p>
+        <p class="product-price">Price coming soon</p>
+      </div>
+    </article>
+
+  </div>
+
+  <p class="sample-note">
+    Sample product displays. Actual product photographs,
+    descriptions, prices and availability will be updated.
+  </p>
+
+</section>
+
+<!-- ABOUT ALISHAN -->
+
+<section id="about">
+
+  <div class="story">
+
+    <div class="story-image">
+      <img
+        src="https://images.unsplash.com/photo-1603252110481-7ba873bf42ab?auto=format&fit=crop&w=1000&q=85"
+        alt="Fashion and craftsmanship">
+    </div>
+
+    <div class="story-text">
+
+      <span>THE ALISHAN IDENTITY</span>
+
+      <h2>
+        Rooted in Culture.<br>
+        Made for Today.
+      </h2>
+
+      <p>
+        Alishan celebrates the beauty of Bangladeshi clothing
+        through a contemporary perspective. Inspired by cultural
+        traditions and evolving fashion, our collections bring
+        together timeless identity and modern expression.
+      </p>
+
+      <p>
+        From elegant Panjabis to graceful Salwar Kameez,
+        discover clothing that makes tradition feel fresh,
+        personal and effortlessly stylish.
+      </p>
+
+      <a href="#contact" class="btn">
+        CONNECT WITH US →
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- FINAL BANNER -->
+
+<div class="banner">
+
+  <h2>Style That Speaks Your Identity.</h2>
+
+  <p>
+    Discover the Alishan collection and embrace your own
+    expression of tradition.
+  </p>
+
+  <a href="#collections" class="btn btn-white">
+    DISCOVER ALISHAN
+  </a>
+
+</div>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer id="contact">
+
+  <div class="footer-grid">
+
+    <div class="footer-brand">
+
+      <a href="#home" class="logo">
+        ALISHAN
+        <span class="logo-sub">TRADITION, REIMAGINED</span>
+      </a>
+
+      <p>
+        Contemporary Bangladeshi fashion,
+        bringing cultural heritage and modern
+        expression together.
+      </p>
+
+      <div class="socials">
+
+        <a
+          href="https://www.facebook.com/share/1AGec1BAfG/"
+          target="_blank"
+          rel="noopener"
+          aria-label="Facebook">
+          f
+        </a>
+
+        <a
+          href="https://www.whatsapp.com/"
+          target="_blank"
+          rel="noopener"
+          aria-label="WhatsApp">
+          W
+        </a>
+
+        <a
+          href="https://www.instagram.com/"
+          target="_blank"
+          rel="noopener"
+          aria-label="Instagram">
+          ◎
+        </a>
+
+      </div>
+
+      <p class="future-domain">
+        Future domain: differenttouch.com
+      </p>
+
+    </div>
+
+    <div class="footer-column">
+      <h3>EXPLORE</h3>
+      <a href="#home">Home</a>
+      <a href="#collections">Collections</a>
+      <a href="#featured">Featured</a>
+      <a href="#about">Our Story</a>
+    </div>
+
+    <div class="footer-column">
+      <h3>COLLECTIONS</h3>
+      <a href="#featured" data-filter-link="men">Men</a>
+      <a href="#featured" data-filter-link="women">Women</a>
+      <a href="#featured" data-filter-link="boys">Boys</a>
+      <a href="#featured" data-filter-link="girls">Girls</a>
+    </div>
+
+    <div class="footer-column">
+      <h3>CONNECT</h3>
+      <a href="https://www.facebook.com/share/1AGec1BAfG/" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.whatsapp.com/" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+      <p>Follow our social pages for updates and enquiries.</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <span>© 2026 ALISHAN. All rights reserved.</span>
+    <span>Tradition, Reimagined.</span>
+  </div>
+
+</footer>
+
+<script>
+
+// MOBILE NAVIGATION
+
+const menuToggle = document.getElementById('menuToggle');
+const navigation = document.getElementById('navigation');
+
+menuToggle.addEventListener('click', function() {
+  navigation.classList.toggle('open');
+
+  menuToggle.textContent =
+    navigation.classList.contains('open') ? '×' : '☰';
+});
+
+navigation.querySelectorAll('a').forEach(function(link) {
+  link.addEventListener('click', function() {
+    navigation.classList.remove('open');
+    menuToggle.textContent = '☰';
+  });
+});
+
+// PRODUCT FILTERS
+
+const filterButtons = document.querySelectorAll('.filter');
+const products = document.querySelectorAll('.product');
+
+function showCategory(category) {
+
+  products.forEach(function(product) {
+    const match =
+      category === 'all' ||
+      product.dataset.type === category;
+
+    product.hidden = !match;
+  });
+
+  filterButtons.forEach(function(button) {
+    button.classList.toggle(
+      'active',
+      button.dataset.filter === category
+    );
+  });
+}
+
+filterButtons.forEach(function(button) {
+  button.ad
